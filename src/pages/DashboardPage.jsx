@@ -112,7 +112,7 @@ export default function DashboardPage({
         <section className="card">
           <div className="card__header">
             <div>
-              <h3 className="card__title">Monthly Income vs Expense</h3>
+              <h3 className="card__title">Monthly Income vs Expenseeeeee</h3>
               <p className="card__subtitle">
                 Comparison across recent active months
               </p>
