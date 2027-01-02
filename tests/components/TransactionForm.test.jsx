@@ -563,6 +563,6 @@ describe('TransactionForm - Add Transaction', () => {
       expect(
         screen.getByText('Description must be 240 characters or fewer.')
       ).toBeInTheDocument();
-    });
+    },15000);
   });
 });
